@@ -1,0 +1,13 @@
+import SchurDirichletGap
+
+#print axioms SchurDirichletGap.schur_dirichlet_gap
+#print axioms SchurDirichletGap.schur_dirichlet_gap_unit_diag
+#print axioms SchurDirichletGap.equicorrelated_hadamard
+#print axioms SchurDirichletGap.equicorrelated_gap_difference
+#print axioms SchurDirichletGap.equicorrelated_gap_difference_posSemidef
+#print axioms SchurDirichletGap.ess_mul_smat_conj
+#print axioms SchurDirichletGap.smat_mul_smat_conj
+#print axioms SchurDirichletGap.yss_eq
+#print axioms SchurDirichletGap.mmat_mul_smat_conj
+#print axioms SchurDirichletGap.gram_identity
+#print axioms SchurDirichletGap.mmat_gram
