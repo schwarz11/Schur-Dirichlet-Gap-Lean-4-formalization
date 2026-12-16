@@ -75,6 +75,13 @@ To build against a local Mathlib checkout instead of the pinned remote, create
    "manifestFile": "lake-manifest.json", "dir": "../mathlib4", "copy": false}]}
 ```
 
+## Contributions
+
+The Lean 4 statements and proofs in this repository were produced with the AI
+coding agent Codex CLI, driven by the MiniMax M4 and DeepSeek-V4.1-Flash-1017
+models, working under the direction of the authors. Every proof is
+machine-checked with Lean 4.37.0 and Mathlib v4.37.0, and no `sorry` is used.
+
 ## License
 
 MIT, see `LICENSE`.
