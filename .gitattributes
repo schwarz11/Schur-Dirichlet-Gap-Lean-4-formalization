@@ -1,0 +1,6 @@
+# Keep Lean sources and the toolchain file byte-identical across platforms.
+*.lean text eol=lf
+lean-toolchain text eol=lf
+lakefile.lean text eol=lf
+lake-manifest.json text eol=lf
+*.yml text eol=lf
